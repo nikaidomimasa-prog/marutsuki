@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>どら焼き処 まる月</title>
+<meta name="claude:search" content="どら焼き屋のホームページの見本です。お品書き、こだわり、店舗案内を一ページで見られます。藍色と焼き色を使った和風のデザインです。">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* 藍の暖簾 → 焼き色のどら焼き → 品書き の順に縦一列 */
+:root{--ai:#1f2f52;--kinari:#f6f1e6;--sumi:#2a2320;--yaki:#a85a1f;--kawa:#d9933f;--an:#5a2a27;--line:#d8ccb4;
+--mincho:"Shippori Mincho","Hiragino Mincho ProN",serif;--gothic:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--kinari);color:var(--sumi);font:16px/1.9 var(--gothic)}
+h1,h2,h3{font-family:var(--mincho);line-height:1.5;text-wrap:balance}
+h2{font-size:1.75rem;text-align:center;margin-bottom:32px;letter-spacing:.2em}
+section{max-width:920px;margin:0 auto;padding:64px 20px}
+a{color:inherit}a:focus-visible{outline:3px solid var(--kawa);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--ai);color:var(--kinari)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;max-width:920px;margin:0 auto;padding:16px 20px}
+nav b{font-family:var(--mincho);letter-spacing:.15em}
+nav div{display:flex;gap:20px}nav a{text-decoration:none;font-size:.9rem}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:32px;max-width:920px;margin:0 auto;padding:40px 20px 72px}
+.hero h1{font-size:clamp(2rem,6vw,3rem);letter-spacing:.12em}
+.hero p{margin-top:16px}
+.hero svg{width:min(360px,100%);height:auto}
+.note{display:inline-block;margin-top:20px;font-size:.8rem;border:1px solid;padding:2px 10px}
+</style>
+<header>
+<nav><b>まる月</b><div><a href="#menu">お品書き</a><a href="#kodawari">こだわり</a><a href="#shop">店舗案内</a></div></nav>
+<div class="hero">
+<div>
+<h1>まあるく焼いて、<br>ほっとひと息。</h1>
+<p>一枚ずつ銅板で焼く、手づくりのどら焼き。</p>
+<span class="note">これは見本です。店名・価格・店舗情報は仮の内容です</span>
+</div>
+<svg viewBox="0 0 360 260" role="img" aria-label="どら焼きのイラスト">
+<circle cx="180" cy="130" r="125" fill="#f6f1e6" opacity=".1"/>
+<ellipse cx="180" cy="168" rx="128" ry="42" fill="#d9933f"/>
+<ellipse cx="180" cy="160" rx="120" ry="34" fill="#f0c67c"/>
+<path d="M66 150q20 34 114 32t114-32q-20-30-114-30T66 150z" fill="#5a2a27"/>
+<g fill="#7a3d35"><circle cx="112" cy="163" r="8"/><circle cx="160" cy="171" r="9"/><circle cx="214" cy="170" r="8"/><circle cx="256" cy="160" r="7"/></g>
+<path d="M52 138C56 84 112 56 180 56s124 28 128 82c-20 22-70 30-128 30S72 160 52 138z" fill="#f0c67c"/>
+<path d="M62 132C70 86 118 62 180 62s110 24 118 70c-22 17-68 25-118 25S84 149 62 132z" fill="#a85a1f"/>
+<ellipse cx="150" cy="94" rx="46" ry="14" fill="#fff" opacity=".16"/>
+</svg>
+</div>
+</header>
+
+<style>
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 48px;list-style:none}
+.items li{border-bottom:1px solid var(--line);padding:18px 0}
+.items div{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.items h3{font-size:1.15rem}.items span{color:var(--yaki);font-weight:700;white-space:nowrap}
+.items p{font-size:.9rem}
+.small{text-align:center;font-size:.8rem;margin-top:20px}
+</style>
+<section id="menu">
+<h2>お品書き</h2>
+<ul class="items">
+<li><div><h3>どら焼き（つぶあん）</h3><span>220円</span></div><p>小豆の粒を残して炊いた、定番の一品。</p></li>
+<li><div><h3>栗どら焼き</h3><span>320円</span></div><p>大きめの栗の甘露煮をはさみました。</p></li>
+<li><div><h3>バターどら焼き</h3><span>280円</span></div><p>あんの甘さに、塩気のあるバター。</p></li>
+<li><div><h3>抹茶どら焼き</h3><span>260円</span></div><p>抹茶あんのほろ苦さが後をひきます。</p></li>
+<li><div><h3>生クリームどら焼き</h3><span>300円</span></div><p>冷やしておいしい、ふんわりクリーム。</p></li>
+<li><div><h3>詰め合わせ（6個箱）</h3><span>1,600円</span></div><p>手土産や年末年始のご挨拶に。</p></li>
+</ul>
+<p class="small">価格は税込（仮）。アレルゲン：小麦・卵・乳成分など。詳しくは店頭でおたずねください。</p>
+</section>
+
+<style>
+#kodawari{border-top:1px solid var(--line)}
+.kodawari{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;text-align:center}
+.kodawari h3{color:var(--an);font-size:1.6rem;margin-bottom:8px}
+</style>
+<section id="kodawari">
+<h2>三つのこだわり</h2>
+<div class="kodawari">
+<div><h3>皮</h3><p>卵と蜂蜜を合わせた生地を寝かせ、銅板でしっとりと焼き上げます。</p></div>
+<div><h3>あん</h3><p>北海道産の小豆を、店の釜でじっくり炊いています。</p></div>
+<div><h3>その日焼き</h3><p>朝に焼いた分をその日のうちに。売り切れ次第、店じまいです。</p></div>
+</div>
+</section>
+
+<style>
+#shop{border-top:1px solid var(--line)}
+dl{display:grid;grid-template-columns:7em 1fr;max-width:560px;margin:0 auto}
+dt,dd{padding:14px 0;border-bottom:1px solid var(--line)}dt{font-weight:700}
+footer{background:var(--ai);color:var(--kinari);text-align:center;padding:28px 20px;font-size:.85rem}
+</style>
+<section id="shop">
+<h2>店舗案内</h2>
+<dl>
+<dt>営業時間</dt><dd>10:00〜18:00（売り切れ次第終了）</dd>
+<dt>定休日</dt><dd>水曜日</dd>
+<dt>年末年始</dt><dd>休業日が決まり次第お知らせします</dd>
+<dt>所在地</dt><dd>〒000-0000　〇〇県〇〇市〇〇町0-0</dd>
+<dt>電話</dt><dd>00-0000-0000</dd>
+<dt>アクセス</dt><dd>〇〇駅から徒歩5分</dd>
+</dl>
+</section>
+<footer>どら焼き処 まる月（見本）</footer>
+</body>
+</html>
